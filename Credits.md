@@ -84,6 +84,7 @@
 * [Default Dance](https://forums.alliedmods.net/showpost.php?p=2622494&postcount=1) by ShadowMarioBR
 * [Gangnam Style](https://steamcommunity.com/groups/ZenResort) from Zen Resort
 * [Get Griddy](https://steamcommunity.com/groups/ZenResort) from Zen Resort
+* [Jukebox](https://tf2maps.net/downloads/jukebox.558/) by SiniStarR
 * [Thriller](https://steamcommunity.com/groups/ZenResort) from Zen Resort
 * [Toca Toca](https://steamcommunity.com/groups/ZenResort) from Zen Resort
 * [2 Phut Hon](https://steamcommunity.com/groups/ZenResort) from Zen Resort
