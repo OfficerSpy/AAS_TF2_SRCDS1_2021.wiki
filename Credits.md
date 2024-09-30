@@ -77,3 +77,14 @@
 * Robot Sniper Boss from Operation Digital Directive
 * Skeleton Sniper Mafia from [Spineyard](https://wiki.teamfortress.com/wiki/Spineyard)
 * Tommygun from [Spineyard](https://wiki.teamfortress.com/wiki/Spineyard)
+* [Pop It, Don't Drop It](https://forums.alliedmods.net/showpost.php?p=1532083&postcount=2) by FlaminSarge
+* [Crotch Chop](https://forums.alliedmods.net/showpost.php?p=1532083&postcount=2) by FlaminSarge
+* [See Tinh](https://youtu.be/sH1toIZYVdM?si=ZGcw9yL0z3nIfO_M) by Estouls Aruta
+* [Shake It](https://youtu.be/0KWOC4daCOQ?si=NCnIgrn1KOS9zXHe) by Estouls Aruta
+* [Default Dance](https://forums.alliedmods.net/showpost.php?p=2622494&postcount=1) by ShadowMarioBR
+* [Gangnam Style](https://steamcommunity.com/groups/ZenResort) from Zen Resort
+* [Get Griddy](https://steamcommunity.com/groups/ZenResort) from Zen Resort
+* [Thriller](https://steamcommunity.com/groups/ZenResort) from Zen Resort
+* [Toca Toca](https://steamcommunity.com/groups/ZenResort) from Zen Resort
+* [2 Phut Hon](https://steamcommunity.com/groups/ZenResort) from Zen Resort
+* [Dr Livesey Walk](https://steamcommunity.com/groups/ZenResort) from Zen Resort
