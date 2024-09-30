@@ -44,3 +44,36 @@
 * [Waterfront](https://steamcommunity.com/sharedfiles/filedetails/?id=947749085) by signalmax
 * [Yiresa](https://steamcommunity.com/sharedfiles/filedetails/?id=2092586511) by PigPig
 * [Yucatan](https://steamcommunity.com/sharedfiles/filedetails/?id=528867291) by Snow
+# Models
+* [Hatsune Miku](https://forums.alliedmods.net/showpost.php?p=2193708&postcount=2) by KOiSHi♡
+* W.A.S.P. Launcher from Operation Digital Directive
+* Thumper from Operation Digital Directive
+* Red Sentry Buster from Operation Digital Directive
+* [Yoshi Egg](https://steamcommunity.com/sharedfiles/filedetails/?id=2284280973) by CynfulEntity
+* Tank Red Drill from Operation Rewired Rampage
+* Tank Turret Model from Operation Rewired Rampage
+* Goliatron from Operation Rewired Rampage
+* Goliatron Shoulder Sentry from Operation Rewired Rampage
+* Hatch Shield from Operation Rewired Rampage
+* Red Sentry Buster from Operation Rewired Rampage
+* Bunker Minigun from Operation Rewired Rampage
+* Reversemvm Redwall from Operation Rewired Rampage
+* Gray Robot Scout from Operation Hexadecimal Horrors
+* Gray Robot Soldier from Operation Hexadecimal Horrors
+* Gray Robot Pyro from Operation Hexadecimal Horrors
+* Gray Robot Demoman from Operation Hexadecimal Horrors
+* Gray Robot Heavy from Operation Hexadecimal Horrors
+* Gray Robot Engineer from Operation Hexadecimal Horrors
+* Gray Robot Medic from Operation Hexadecimal Horrors
+* Gray Robot Sniper from Operation Hexadecimal Horrors
+* Gray Robot Spy from Operation Hexadecimal Horrors
+* Gray Robot Scout Boss from Operation Hexadecimal Horrors
+* Gray Robot Soldier Boss from Operation Hexadecimal Horrors
+* Gray Robot Pyro Boss from Operation Hexadecimal Horrors
+* Gray Robot Demoman Boss from Operation Hexadecimal Horrors
+* Gray Robot Heavy Boss from Operation Hexadecimal Horrors
+* Robot Spawnpoint from Operation Rewired Rampage
+* Saxtron Hale from Operation Galvanized Gauntlet
+* Robot Sniper Boss from Operation Digital Directive
+* Skeleton Sniper Mafia from [Spineyard](https://wiki.teamfortress.com/wiki/Spineyard)
+* Tommygun from [Spineyard](https://wiki.teamfortress.com/wiki/Spineyard)
